@@ -64,3 +64,6 @@ footer{background:var(--ink);color:var(--paper)}
 .division-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .division-links a{font-weight:650;border-top:3px solid var(--division);padding-top:12px}
 @media(max-width:760px){.use-case,.division-links{grid-template-columns:1fr}.use-case{gap:12px}}
+.related{padding-left:1.25rem;margin:17px 0 0;color:var(--muted)}
+.related li+li{margin-top:8px}
+.related a{color:var(--ink);font-weight:650}
